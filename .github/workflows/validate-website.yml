@@ -13,6 +13,7 @@ jobs:
           for file in assets/*.js scripts/*.cjs; do node --check "$file"; done
           node scripts/check-site.cjs
           node scripts/check-assistant.mjs
+          node scripts/check-redesign.cjs
       - name: Validate Hostinger PHP contact handler
         run: php -l contact.php
       - name: Check required static files

@@ -69,7 +69,7 @@
       }
       fill.style.transform=`scaleX(${progress.toFixed(4)})`;
     }
-    function translateJourney(){const language=safeStorage.getItem('euro-nexusion-language')||'de';section.querySelectorAll('[data-de][data-en]').forEach(el=>el.textContent=el.dataset[language]);}
+    function translateJourney(){const language=document.documentElement.lang==='en'?'en':'de';section.querySelectorAll('[data-de][data-en]').forEach(el=>el.textContent=el.dataset[language]);}
     function syncPlane(){const plane=section.querySelector('.ej-image-flight-still');if(plane){const paused=document.body.classList.contains('motionPaused')||reduce.matches;const target=paused?'assets/identity/ex-plane-still.webp':'assets/identity/ex-plane.webp';if(!plane.src.endsWith(target))plane.src=target;}}
     syncPlane();new MutationObserver(syncPlane).observe(document.body,{attributes:true,attributeFilter:['class']});reduce.addEventListener('change',syncPlane);
     const schedule=()=>{if(!raf)raf=requestAnimationFrame(render);};
