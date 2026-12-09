@@ -13,7 +13,7 @@ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':
 const bi=(de,en,tag='span')=>`<${tag} data-de="${escape(de)}" data-en="${escape(en)}">${escape(de)}</${tag}>`;
 let home=fs.readFileSync(path.join(root,'assets/home-redesign.html'),'utf8');
 // Serve the licensed real photograph locally. All variants are smaller than its original.
-home=home.replace(/<picture>[\s\S]*?<\/picture>/,'<picture><source media="(max-width:720px)" srcset="assets/hero/server-racks-960.webp 960w, assets/hero/server-racks-1920.webp 1920w" sizes="100vw"><img class="en-hero-photo" src="assets/hero/server-racks-1920.webp" srcset="assets/hero/server-racks-960.webp 960w, assets/hero/server-racks-1920.webp 1920w, assets/hero/server-racks-3840.webp 3840w" sizes="(max-width: 720px) 100vw, 55vw" width="3840" height="2160" alt="" decoding="async" fetchpriority="high"></picture>');
+home=home.replace(/<picture>[\s\S]*?<\/picture>/,'<picture><source media="(max-width:720px)" srcset="assets/hero/server-racks-960.webp 960w, assets/hero/server-racks-1920.webp 1920w" sizes="100vw"><img class="en-hero-photo" src="assets/hero/server-racks-1920.webp" srcset="assets/hero/server-racks-960.webp 960w, assets/hero/server-racks-1920.webp 1920w, assets/hero/server-racks-3840.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" decoding="async" fetchpriority="high"></picture>');
 const grid=cards.map(([group,,de,en,description,english,image,search])=>`<article class="en-product" data-group="${group}" data-search="${search}"><div class="en-product-visual"><img src="assets/images/${image}.webp" alt="" width="1100" height="733" loading="lazy" decoding="async"></div><div class="en-product-copy">${bi(de,en,'h3')}${bi(description,english,'p')}<a href="contact.html?request=${encodeURIComponent('Produktbereich: '+de)}">${bi('Projekt anfragen','Discuss your project')}</a></div></article>`).join('');
 home=home.replace(/<div class="en-product-grid" id="portfolio-grid">[\s\S]*?<\/div>(?=<p class="en-no-results")/,`<div class="en-product-grid" id="portfolio-grid">${grid}</div>`);
 home=home.replace('<span>Europa</span>','<span data-de="Europa" data-en="Europe">Europa</span>');
@@ -27,9 +27,9 @@ app=app.replace(/^PAGES\.home=PAGES\.home\.replace[^\n]*\n/m,'');
 app=app.replace('<nav class="links">','<nav class="links" id="site-menu" aria-label="Hauptnavigation" data-label-de="Hauptnavigation" data-label-en="Main navigation">');
 app=app.replace('id="menuBtn" aria-expanded','id="menuBtn" aria-controls="site-menu" aria-expanded');
 fs.writeFileSync(appPath,app);
-const version='20261209';
+const version='20261210';
 function motionVersion(source) {
-  return source.replace(/(assets\/(?:scroll-journey|motion)\.(?:css|js)|assets\/brand-motion-hd\.css)\?v=\d+/g, `$1?v=${version}`);
+  return source.replace(/(assets\/(?:scroll-journey|motion)\.(?:css|js)|assets\/(?:brand-motion-hd|brands)\.css)\?v=\d+/g, `$1?v=${version}`);
 }
 for(const name of fs.readdirSync(root).filter(n=>n.endsWith('.html'))){
  let html=motionVersion(fs.readFileSync(path.join(root,name),'utf8'));
