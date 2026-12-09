@@ -1,0 +1,226 @@
+/* Catalogue-led secondary pages. Shared shell and homepage belong to redesign.css. */
+body:not([data-page="home"]) main{background:#f5f7fb;color:#091747}
+body:not([data-page="home"]) .section{padding:clamp(64px,7vw,112px) 0}
+body:not([data-page="home"]) .section.soft{background:#e6f0ff}
+body:not([data-page="home"]) .sectionHead{align-items:flex-end;gap:40px;margin-bottom:44px}
+body:not([data-page="home"]) .sectionHead h2,
+body:not([data-page="home"]) .companyGrid h2{color:#091747;font-size:clamp(2rem,3.8vw,3.6rem);font-weight:550;letter-spacing:-.05em;line-height:1.12}
+body:not([data-page="home"]) .sectionHead p,
+body:not([data-page="home"]) .companyGrid p{color:#53617b;font-size:1rem;line-height:1.85}
+body:not([data-page="home"]) main .eyebrow{font-size:.875rem;letter-spacing:.12em;color:#1746a2}
+
+/* A wide editorial heading, with the supplied imagery held behind the copy. */
+body .pageHero,
+body .manufacturerHero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(64px,7vw,112px) 0;background-color:#091747;color:#fff;border-bottom:1px solid #ffffff15}
+body .pageHero{background-image:radial-gradient(ellipse at 86% 20%,#1746a245,transparent 58%),linear-gradient(115deg,#091747,#0b2058)}
+body .pageHero:before{display:block;position:absolute;content:"";width:600px;height:600px;right:-260px;top:-350px;border:1px solid #7db2ff26;border-radius:50%;pointer-events:none;z-index:-1}
+body .pageHero-photo{background-image:linear-gradient(90deg,#091747fa 0%,#091747f2 32%,#091747a8 65%,#09174755),var(--page-photo);background-position:center;background-size:cover;min-height:450px}
+body .pageHero h1{max-width:980px;color:#fff;font-size:clamp(2.8rem,5.3vw,5.5rem);line-height:1.03;letter-spacing:-.055em;font-weight:600;margin:26px 0}
+body .pageHero p{max-width:690px;color:#d4e1f7;font-size:clamp(1rem,1.3vw,1.125rem);line-height:1.8}
+body .pageHero h2{color:#e6f0ff;font-size:1.5rem;line-height:1.45;max-width:760px}
+body .pageHero .eyebrow,
+body .pageHero>div>a{color:#a7c7ff;font-size:.875rem}
+body .pageHero .eyebrow:before{background:#ff806a}
+
+/* Product and solution cards use genuine catalogue spacing, not tiny dashboard tiles. */
+body:not([data-page="home"]) .solutionGrid,
+body:not([data-page="home"]) .productGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+body:not([data-page="home"]) .solutionCard,
+body:not([data-page="home"]) .productCard{position:relative;padding:0 0 30px;background:#fff;border:1px solid #dfe6f2;border-radius:16px;box-shadow:none;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+body:not([data-page="home"]) .solutionCard:before,
+body:not([data-page="home"]) .productCard:before{display:none}
+body:not([data-page="home"]) .solutionCard:hover,
+body:not([data-page="home"]) .productCard:hover{transform:none;border-color:#94b4ec;box-shadow:0 12px 30px #0917470c}
+body:not([data-page="home"]) .cardPhoto{height:auto;aspect-ratio:1.45;margin:0 0 28px;border-radius:0;background:#e6f0ff;overflow:hidden}
+body:not([data-page="home"]) .cardPhoto img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+body:not([data-page="home"]) .solutionCard:hover .cardPhoto img,
+body:not([data-page="home"]) .productCard:hover .cardPhoto img{transform:scale(1.035)}
+body:not([data-page="home"]) .solutionCard>:not(.cardPhoto),
+body:not([data-page="home"]) .productCard>:not(.cardPhoto){margin-left:28px;margin-right:28px}
+body:not([data-page="home"]) .solutionCard>span,
+body:not([data-page="home"]) .productCard>small{font-size:.875rem;color:#1746a2;letter-spacing:.06em;font-weight:600}
+body:not([data-page="home"]) .solutionCard h3,
+body:not([data-page="home"]) .productCard h3{margin-top:12px;margin-bottom:16px;color:#091747;font-size:1.55rem;font-weight:600;line-height:1.25;letter-spacing:-.035em}
+body:not([data-page="home"]) .solutionCard p,
+body:not([data-page="home"]) .productCard p{font-size:1rem;line-height:1.8;color:#53617b;min-height:5.4em}
+body:not([data-page="home"]) .solutionCard a,
+body:not([data-page="home"]) .productCard a{display:inline-flex;min-height:44px;align-items:center;font-size:.9375rem;color:#1746a2;font-weight:650;border-bottom:1px solid #cad9f3}
+
+/* Service descriptions become a readable, broad editorial list. */
+body[data-page="services"] .serviceList{max-width:1080px;margin:auto}
+body[data-page="services"] .serviceList article{display:grid;grid-template-columns:72px minmax(0,1fr);gap:30px;padding:38px 0;border-top:1px solid #d9e2f1;border-bottom:0;background:transparent}
+body[data-page="services"] .serviceList article>span{font-size:.875rem;color:#1746a2;padding-top:8px}
+body[data-page="services"] .serviceList article h3{color:#091747;font-size:clamp(1.6rem,2.6vw,2.4rem);font-weight:550;line-height:1.2;margin-top:0;margin-bottom:15px}
+body[data-page="services"] .serviceList article p{color:#53617b;font-size:1.0625rem;line-height:1.85;max-width:820px}
+
+/* Manufacturers are text-led unless artwork rights are confirmed. */
+body[data-page="brands"] .manufacturerGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-bottom:40px}
+body[data-page="brands"] .manufacturerCard{display:flex;flex-direction:column;min-height:280px;padding:32px;background:#fff;border:1px solid #dfe6f2;border-radius:16px;color:#091747;box-shadow:none}
+body[data-page="brands"] .manufacturerCard:hover{transform:translateY(-3px);border-color:#9bb8ea;box-shadow:0 14px 36px #09174709}
+body[data-page="brands"] .manufacturerCard small{font-size:.875rem;line-height:1.6;color:#53617b;letter-spacing:.03em}
+body[data-page="brands"] .manufacturerCard h3{font-size:1.75rem;color:#091747;font-weight:600;line-height:1.2;margin:16px 0}
+body[data-page="brands"] .manufacturerCard p{font-size:1rem;color:#53617b;line-height:1.75}
+body[data-page="brands"] .manufacturerCard>span{font-size:.9375rem;line-height:1.6;margin-top:auto;padding-top:22px;color:#1746a2}
+body[data-page="brands"] .section.soft>.wrap>h2{font-size:clamp(2rem,3vw,3rem);color:#091747}
+body[data-page="brands"] .section.soft>.wrap>p{font-size:1rem;max-width:800px;color:#53617b}
+body[data-page="brands"] .section.soft .manufacturerCard{max-width:720px;margin-top:30px;min-height:0}
+body .manufacturerHero{background:radial-gradient(ellipse at 80% 30%,#1746a23d,transparent 60%),#091747}
+body .manufacturerHeroGrid{grid-template-columns:1.1fr 1fr;gap:clamp(36px,6vw,88px);align-items:center}
+body .manufacturerHero nav{font-size:.875rem;line-height:1.7;color:#a7c7ff;margin-bottom:28px}
+body .manufacturerHero h1{color:#fff;font-size:clamp(2.8rem,5vw,5.3rem);font-weight:600;line-height:1.04;letter-spacing:-.055em;overflow-wrap:normal;word-break:normal;hyphens:auto}
+body .manufacturerHero h2{font-size:1.5rem;line-height:1.45;color:#e6f0ff;letter-spacing:-.025em}
+body .manufacturerHero p{font-size:1rem;line-height:1.8;color:#c5d5ef}
+body .manufacturerHero .manufacturerHeroGrid>img{width:100%;height:auto;aspect-ratio:1.18;object-fit:cover;max-height:510px;border-radius:18px;border:1px solid #ffffff20;background:#e6f0ff}
+body .manufacturerHero .brandHeroLogo{max-width:220px!important;background:#fff;border-radius:10px;padding:15px 20px}
+body[data-page="brand"] .manufacturerCategories{gap:36px;margin:36px 0 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+body[data-page="brand"] .manufacturerCategories article{border-top:2px solid #1746a2;padding:28px 0}
+body[data-page="brand"] .manufacturerCategories article>span{font-size:.875rem;line-height:1.5;color:#1746a2}
+body[data-page="brand"] .manufacturerCategories h3{font-size:1.4rem;color:#091747;line-height:1.3}
+body[data-page="brand"] .manufacturerCategories p{color:#53617b;font-size:1rem;line-height:1.8}
+body[data-page="brand"] .factPanel{background:#fff;border:1px solid #d2e0f6;border-radius:16px;padding:32px}
+body[data-page="brand"] .factPanel h3{color:#091747;font-size:1.4rem}
+body[data-page="brand"] .factPanel p{color:#53617b;font-size:1rem;line-height:1.8}
+body[data-page="brand"] .manufacturerFaq{max-width:1000px}
+body[data-page="brand"] .manufacturerFaq h2{font-size:clamp(2rem,3vw,3rem);color:#091747;margin-bottom:36px}
+body[data-page="brand"] .manufacturerFaq details,
+body[data-page="channel"] .legal details{padding:26px 0;border-bottom:1px solid #d7e1f1}
+body[data-page="brand"] .manufacturerFaq summary,
+body[data-page="channel"] .legal summary{font-size:1.125rem;line-height:1.6;color:#091747;font-weight:600;cursor:pointer;padding-right:24px}
+body[data-page="brand"] .manufacturerFaq p{font-size:1rem;line-height:1.85;color:#53617b;max-width:850px}
+body[data-page="brand"] .manufacturerFaq a{color:#1746a2;text-decoration:underline;text-underline-offset:4px}
+
+/* Company and contact retain all original content and field contracts. */
+body[data-page="company"] .companyGrid{gap:56px;grid-template-columns:1.1fr 1fr;align-items:start}
+body[data-page="company"] .companyGrid>div>p{max-width:720px}
+body[data-page="company"] .companyPhoto{margin:0;grid-column:1/-1}
+body[data-page="company"] .companyPhoto img{height:clamp(280px,35vw,540px);object-fit:cover;border-radius:18px}
+body[data-page="company"] .companyPhoto figcaption{font-size:.875rem;color:#53617b;margin-top:16px}
+body[data-page="contact"] .contactGrid{gap:48px;align-items:start;grid-template-columns:.82fr 1.18fr}
+body[data-page="contact"] .contactPanel{padding:42px;border:1px solid #ffffff15;border-radius:18px;background:linear-gradient(140deg,#091747,#0d2c8e);color:#fff;box-shadow:none}
+body[data-page="contact"] .contactPanel h2{color:#fff;font-size:2rem;font-weight:550;line-height:1.2;margin-top:0}
+body[data-page="contact"] .contactPanel p{color:#cad9f3;font-size:1rem;line-height:1.8}
+body[data-page="contact"] .contactPanel>a{display:block;font-size:clamp(1rem,1.5vw,1.3rem);overflow-wrap:anywhere;line-height:1.8}
+body[data-page="contact"] .contactPanel small{color:#cad9f3;font-size:.875rem;line-height:1.7}
+body[data-page="contact"] .contactForm{padding:36px;border:1px solid #dfe6f2;background:#fff;border-radius:18px;gap:22px}
+body[data-page="contact"] .contactForm label{font-size:.9375rem;line-height:1.6;font-weight:550;color:#243556}
+body[data-page="contact"] .contactForm input,
+body[data-page="contact"] .contactForm textarea,
+body[data-page="contact"] .contactForm select{width:100%;font-size:1rem;color:#091747;line-height:1.5;border:1px solid #cdd8ea;border-radius:9px;padding:14px 16px;background:#f8faff;box-shadow:none;margin-top:8px}
+body[data-page="contact"] .contactForm input:focus,
+body[data-page="contact"] .contactForm textarea:focus,
+body[data-page="contact"] .contactForm select:focus{outline:2px solid #7db2ff;outline-offset:2px;border-color:#1746a2;background:#fff}
+body[data-page="contact"] .contactForm textarea{min-height:185px;resize:vertical}
+body[data-page="contact"] .contactForm input[type="checkbox"]{width:19px;height:19px;margin:2px 8px 0 0;flex:0 0 19px;accent-color:#1746a2}
+body[data-page="contact"] .contactForm small,
+body[data-page="contact"] .form-status{font-size:.875rem;line-height:1.75;color:#53617b}
+body[data-page="contact"] .contactForm a{color:#1746a2;text-decoration:underline;text-underline-offset:3px}
+
+/* Legal text stays comfortable to read rather than filling a 4K monitor. */
+body:not([data-page="home"]) .legal{max-width:900px;color:#243556;font-size:1rem;line-height:1.9}
+body:not([data-page="home"]) .legal h2{font-size:1.8rem;line-height:1.3;letter-spacing:-.035em;color:#091747;margin-top:42px;margin-bottom:18px}
+body:not([data-page="home"]) .legal h3{font-size:1.3rem;line-height:1.45;color:#091747;margin-top:32px}
+body:not([data-page="home"]) .legal p,
+body:not([data-page="home"]) .legal li{font-size:1rem;line-height:1.9;overflow-wrap:anywhere}
+body:not([data-page="home"]) .legal a{color:#1746a2;text-decoration:underline;text-underline-offset:4px}
+body:not([data-page="home"]) .legalNote{padding:24px;background:#e6f0ff;border:1px solid #c6d9f9;border-left:3px solid #1746a2;border-radius:10px;font-size:1rem;line-height:1.85;color:#243556}
+
+/* Dedicated assistant surface only; never alter the floating chat panel. */
+body[data-page="assistant"] .assistantPage{max-width:1040px}
+body[data-page="assistant"] .assistantPage .assistantMessages{height:420px;background:#f8faff;border:1px solid #dfe6f2;border-radius:14px;padding:24px;font-size:1rem;line-height:1.8}
+body[data-page="assistant"] .assistantPage h2{color:#091747;font-size:clamp(1.8rem,3vw,2.8rem)}
+body[data-page="assistant"] .assistantPage p,
+body[data-page="assistant"] .assistantPage label{font-size:1rem;line-height:1.8}
+body[data-page="assistant"] .assistantPage button,
+body[data-page="assistant"] .assistantPage input,
+body[data-page="assistant"] .assistantPage textarea{font-size:1rem}
+body[data-page="assistant"] .assistantPage small{font-size:.875rem;line-height:1.7}
+
+/* Industries and trade are part of the same catalogue, with larger useful labels. */
+body[data-page="industries"]{background:#f5f7fb}
+body[data-page="industries"] .pageHero.industryHero{background:radial-gradient(ellipse at 85% 50%,#1746a24f,transparent 65%),#091747!important}
+body[data-page="industries"] .industryHeroGrid{gap:64px}
+body[data-page="industries"] .industryHero h1{font-size:clamp(2.8rem,5vw,5rem);line-height:1.05;font-weight:600}
+body[data-page="industries"] .industryHero p{font-size:1.0625rem;line-height:1.8;color:#cad9f3}
+body[data-page="industries"] .industryHeroVisual{border:1px solid #ffffff20;border-radius:18px;padding:22px;background:#ffffff05}
+body[data-page="industries"] .industryIntro{max-width:850px;margin-bottom:44px}
+body[data-page="industries"] .industryIntro h2{font-size:clamp(2rem,3.5vw,3.3rem);line-height:1.15;color:#091747;font-weight:550}
+body[data-page="industries"] .industryIntro p{font-size:1rem;line-height:1.8;color:#53617b}
+body[data-page="industries"] .industryGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+body[data-page="industries"] .industryCard{background:#fff!important;border-color:#dfe6f2;border-radius:16px;box-shadow:none}
+body[data-page="industries"] .industryCard:hover{transform:translateY(-3px);border-color:#94b4ec;box-shadow:0 12px 30px #0917470c}
+body[data-page="industries"] .industryPhoto{height:auto;aspect-ratio:1.6}
+body[data-page="industries"] .industryNumber{font-size:.875rem!important;letter-spacing:.04em}
+body[data-page="industries"] .industryBody{padding:28px}
+body[data-page="industries"] .industryBody small{font-size:.875rem;line-height:1.6;letter-spacing:.03em;color:#1746a2}
+body[data-page="industries"] .industryBody h3{min-height:0;color:#091747;font-size:1.5rem;font-weight:550;line-height:1.3;margin:14px 0}
+body[data-page="industries"] .industryBody p{min-height:0;font-size:1rem;color:#53617b;line-height:1.8;margin-bottom:22px}
+body[data-page="industries"] .industryBody a{font-size:.9375rem;min-height:44px;color:#1746a2;border-top-color:#dfe6f2}
+body[data-page="trade"] .tradeFlight{background:#091747;border:1px solid #223c78;border-radius:18px;padding:24px}
+body[data-page="trade"] .tradePhoto>span{font-size:.875rem;line-height:1.6;letter-spacing:.04em}
+body[data-page="trade"] .logisticsBand{background:#e6f0ff}
+body[data-page="trade"] .logisticsHeader h2{color:#091747;font-size:clamp(2rem,3.5vw,3.2rem);line-height:1.2}
+body[data-page="trade"] .logisticsHeader p{color:#53617b;font-size:1rem;line-height:1.8}
+body[data-page="trade"] .logisticsStops{font-size:.875rem;color:#53617b;line-height:1.5}
+body[data-page="trade"] .flightOrigin,
+body[data-page="trade"] .flightDestination{font-size:.875rem;letter-spacing:.03em}
+
+@media(min-width:1920px){
+  body .pageHero{min-height:500px}
+  body[data-page="brands"] .manufacturerGrid{gap:28px}
+  body:not([data-page="home"]) .cardPhoto{aspect-ratio:1.55}
+}
+@media(max-width:1100px){
+  body:not([data-page="home"]) .solutionGrid,
+  body:not([data-page="home"]) .productGrid,
+  body[data-page="brands"] .manufacturerGrid,
+  body[data-page="industries"] .industryGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body .manufacturerHeroGrid{gap:36px}
+  body .manufacturerHero h1{font-size:clamp(2.6rem,5vw,4rem)}
+  body[data-page="brand"] .manufacturerCategories{grid-template-columns:1fr;gap:0}
+  body[data-page="contact"] .contactGrid{grid-template-columns:1fr 1.15fr;gap:26px}
+  body[data-page="contact"] .contactPanel,
+  body[data-page="contact"] .contactForm{padding:28px}
+}
+@media(max-width:760px){
+  body .pageHero,
+  body .manufacturerHero{padding:64px 0}
+  body .pageHero-photo{min-height:400px;background-image:linear-gradient(90deg,#091747f7,#091747ba),var(--page-photo)}
+  body .pageHero h1{font-size:clamp(2.6rem,9vw,4rem);margin:24px 0;max-width:100%}
+  body .pageHero h2{font-size:1.3rem}
+  body .pageHero p{font-size:1rem;line-height:1.8}
+  body .manufacturerHeroGrid,
+  body[data-page="company"] .companyGrid,
+  body[data-page="contact"] .contactGrid,
+  body[data-page="industries"] .industryHeroGrid{grid-template-columns:1fr;gap:32px}
+  body .manufacturerHero .manufacturerHeroGrid>img{aspect-ratio:1.55;max-height:360px}
+  body[data-page="company"] .companyPhoto{grid-column:auto}
+  body[data-page="services"] .serviceList article{grid-template-columns:42px minmax(0,1fr);gap:18px;padding:28px 0}
+  body:not([data-page="home"]) .sectionHead{display:block}
+  body[data-page="assistant"] .assistantPage .assistantMessages{height:350px;padding:18px}
+}
+@media(max-width:560px){
+  body:not([data-page="home"]) .solutionGrid,
+  body:not([data-page="home"]) .productGrid,
+  body[data-page="brands"] .manufacturerGrid,
+  body[data-page="industries"] .industryGrid{grid-template-columns:1fr;gap:24px}
+  body:not([data-page="home"]) .solutionCard p,
+  body:not([data-page="home"]) .productCard p{min-height:0}
+  body:not([data-page="home"]) .cardPhoto{aspect-ratio:1.5}
+  body[data-page="brands"] .manufacturerCard{min-height:0;padding:28px}
+  body[data-page="contact"] .contactForm,
+  body[data-page="contact"] .contactPanel{padding:24px}
+  body[data-page="contact"] .contactForm{grid-template-columns:1fr}
+  body[data-page="contact"] .contactForm>label,
+  body[data-page="contact"] .contactForm>.full{grid-column:1/-1}
+  body[data-page="trade"] .flightOrigin,
+  body[data-page="trade"] .flightDestination{font-size:.875rem;letter-spacing:0;max-width:48%;line-height:1.4}
+  body[data-page="industries"] .industryBody{padding:24px}
+  body:not([data-page="home"]) .legal h2{font-size:1.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  body:not([data-page="home"]) .solutionCard,
+  body:not([data-page="home"]) .productCard,
+  body:not([data-page="home"]) .cardPhoto img,
+  body[data-page="brands"] .manufacturerCard,
+  body[data-page="industries"] .industryCard{transition:none!important;transform:none!important}
+}
