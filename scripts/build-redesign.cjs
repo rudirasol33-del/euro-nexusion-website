@@ -13,8 +13,8 @@ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':
 const bi=(de,en,tag='span')=>`<${tag} data-de="${escape(de)}" data-en="${escape(en)}">${escape(de)}</${tag}>`;
 let home=fs.readFileSync(path.join(root,'assets/home-redesign.html'),'utf8');
 // Serve the licensed real photograph locally. All variants are smaller than its original.
-home=home.replace(/<picture>[\s\S]*?<\/picture>/,'<picture><source media="(max-width:680px)" srcset="assets/hero/server-racks-960.webp 960w, assets/hero/server-racks-1920.webp 1920w" sizes="100vw"><img class="en-hero-photo" src="assets/hero/server-racks-1920.webp" srcset="assets/hero/server-racks-960.webp 960w, assets/hero/server-racks-1920.webp 1920w, assets/hero/server-racks-3840.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" decoding="async" fetchpriority="high"></picture>');
-const grid=cards.map(([group,tag,de,en,description,english,image,search,id])=>`<article class="en-product" data-group="${group}" data-search="${search}"><div class="en-product-visual"><img src="assets/images/${image}.webp" alt="${escape(de)}" data-alt-de="${escape(de)}" data-alt-en="${escape(en)}" width="1100" height="733" loading="lazy" decoding="async"><span class="en-product-tag">${tag}</span></div><div class="en-product-copy">${bi(de,en,'h3')}${bi(description,english,'p')}<a href="contact.html?request=${encodeURIComponent('Produktbereich: '+de)}">${bi('Projekt anfragen','Discuss your project')}</a></div></article>`).join('');
+home=home.replace(/<picture>[\s\S]*?<\/picture>/,'<picture><source media="(max-width:720px)" srcset="assets/hero/server-racks-960.webp 960w, assets/hero/server-racks-1920.webp 1920w" sizes="100vw"><img class="en-hero-photo" src="assets/hero/server-racks-1920.webp" srcset="assets/hero/server-racks-960.webp 960w, assets/hero/server-racks-1920.webp 1920w, assets/hero/server-racks-3840.webp 3840w" sizes="(max-width: 720px) 100vw, 55vw" width="3840" height="2160" alt="" decoding="async" fetchpriority="high"></picture>');
+const grid=cards.map(([group,,de,en,description,english,image,search])=>`<article class="en-product" data-group="${group}" data-search="${search}"><div class="en-product-visual"><img src="assets/images/${image}.webp" alt="" width="1100" height="733" loading="lazy" decoding="async"></div><div class="en-product-copy">${bi(de,en,'h3')}${bi(description,english,'p')}<a href="contact.html?request=${encodeURIComponent('Produktbereich: '+de)}">${bi('Projekt anfragen','Discuss your project')}</a></div></article>`).join('');
 home=home.replace(/<div class="en-product-grid" id="portfolio-grid">[\s\S]*?<\/div>(?=<p class="en-no-results")/,`<div class="en-product-grid" id="portfolio-grid">${grid}</div>`);
 home=home.replace('<span>Europa</span>','<span data-de="Europa" data-en="Europe">Europa</span>');
 fs.writeFileSync(path.join(root,'assets/home-redesign.html'),home);
@@ -27,9 +27,12 @@ app=app.replace(/^PAGES\.home=PAGES\.home\.replace[^\n]*\n/m,'');
 app=app.replace('<nav class="links">','<nav class="links" id="site-menu" aria-label="Hauptnavigation" data-label-de="Hauptnavigation" data-label-en="Main navigation">');
 app=app.replace('id="menuBtn" aria-expanded','id="menuBtn" aria-controls="site-menu" aria-expanded');
 fs.writeFileSync(appPath,app);
-const version='20261208';
+const version='20261209';
+function motionVersion(source) {
+  return source.replace(/(assets\/(?:scroll-journey|motion)\.(?:css|js)|assets\/brand-motion-hd\.css)\?v=\d+/g, `$1?v=${version}`);
+}
 for(const name of fs.readdirSync(root).filter(n=>n.endsWith('.html'))){
- let html=fs.readFileSync(path.join(root,name),'utf8');
+ let html=motionVersion(fs.readFileSync(path.join(root,name),'utf8'));
  html=html.replace(/<link rel="stylesheet" href="assets\/redesign(?:-pages)?\.css[^>]*>/g,'');
  html=html.replace('</head>',`<link rel="stylesheet" href="assets/redesign.css?v=${version}"><link rel="stylesheet" href="assets/redesign-pages.css?v=${version}"></head>`);
  html=html.replace(/<script src="assets\/redesign\.js[^>]*><\/script>/g,'');
@@ -45,7 +48,7 @@ for(const name of fs.readdirSync(root).filter(n=>n.endsWith('.html'))){
  }
  fs.writeFileSync(path.join(root,name),html);
 }
-const generator=path.join(root,'scripts/build-brands.cjs');let gen=fs.readFileSync(generator,'utf8');
+const generator=path.join(root,'scripts/build-brands.cjs');let gen=motionVersion(fs.readFileSync(generator,'utf8'));
 gen=gen.replace(/<link rel="stylesheet" href="assets\/redesign(?:-pages)?\.css[^>]*>/g,'').replace('</head>',`<link rel="stylesheet" href="assets/redesign.css?v=${version}"><link rel="stylesheet" href="assets/redesign-pages.css?v=${version}"></head>`);
 gen=gen.replace(/<script src="assets\/redesign\.js[^>]*><\/script>/g,'').replace('</body>',`<script src="assets/redesign.js?v=${version}"></script></body>`).replace(/(assets\/app\.js)(?:\?[^" ]*)?/g,`$1?v=${version}`);fs.writeFileSync(generator,gen);
 console.log('Rebuilt bilingual homepage and shared redesign includes.');

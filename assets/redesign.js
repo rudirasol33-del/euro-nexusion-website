@@ -38,7 +38,7 @@
   new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   const menu=document.querySelector('#menuBtn'),nav=document.querySelector('.siteHeader .links');
   if(menu)new MutationObserver(labels).observe(menu,{attributes:true,attributeFilter:['aria-expanded']});
-  function closeMenu(){if(!nav?.classList.contains('open'))return;nav.classList.remove('open');menu?.setAttribute('aria-expanded','false');if(menu)menu.textContent='☰';}
+  function closeMenu(){if(!nav?.classList.contains('open'))return;nav.classList.remove('open');menu?.setAttribute('aria-expanded','false');}
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav?.classList.contains('open')){closeMenu();menu?.focus();}});
   document.addEventListener('click',event=>{if(!event.target.closest('.siteHeader'))closeMenu();});
   nav?.addEventListener('click',event=>{if(event.target.closest('a'))closeMenu();});
