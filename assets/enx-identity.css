@@ -1,0 +1,88 @@
+/* ENX / electric blue identity — 2026-12-28 */
+:root{--ink:#071c43;--navy:#061c49;--navy2:#0a2b71;--blue:#0649de;--cyan:#00c7f7;--ice:#e9f4ff;--muted:#415777;--line:#d6e5fa;--soft:#f0f7ff;--white:#fff;--radius:16px;--shadow:0 12px 36px #062d701a}
+html{color-scheme:light;scrollbar-color:#1677e7 #e9f4ff}body{color:var(--ink);font-family:Manrope,'Segoe UI',sans-serif;font-size:16px;line-height:1.65;background:#fff}::selection{background:#b4edff;color:#061c49}
+body :is(h1,h2,h3,h4){font-weight:650;letter-spacing:-.03em;line-height:1.18}
+body p{line-height:1.7;letter-spacing:0}
+body .siteHeader{border-bottom:1px solid #d6e5fa;background:#fff}
+body .siteHeader .nav{gap:20px}
+body .siteHeader .links{font-size:.78rem;font-weight:650;gap:17px;color:#18375e}
+body .links a.on{color:#0649de}body .links a:after{background:#0649de;height:3px}
+body .siteHeader .navCta,body .navCta,body .btn:not(.light):not(.ghost){background:#0649de;color:#fff;border-radius:8px;font-weight:700;box-shadow:none}
+body .siteHeader .navCta:hover,body .btn:not(.light):not(.ghost):hover{background:#0639b8}
+body :is(.langBtn,.menuBtn){color:#0649de;border-color:#c3d9fa;font-weight:700;border-radius:8px}
+body .hero-reference h1{font-size:clamp(2.7rem,5vw,5.2rem);font-weight:690;line-height:1.1;letter-spacing:-.035em;color:#fff}
+body .hero-reference .reference-photo:after{background:linear-gradient(90deg,#061c49f2 0%,#082e7be6 31%,#084ad16e 58%,#0068d112 90%),linear-gradient(0deg,#061e5280,transparent 35%)}
+body .hero-reference p{font-size:clamp(1rem,1.35vw,1.2rem);line-height:1.65;color:#e5f4ff;max-width:510px}
+body .hero-reference-actions .reference-primary{background:#0649de;color:#fff;border-color:#377dfc;font-weight:700}
+body .hero-reference-actions .reference-secondary{background:#06245a99;border-color:#91caff;color:#fff;font-weight:650}
+body .hero-reference-actions .reference-primary:hover{background:#003bbf;color:white}
+body .hero-reference-actions .reference-secondary:hover{background:#fff;color:#0649de}
+body .route-controls button,body .route-controls a{background:#071f55cc;border-color:#91caff80}
+body .reference-facts{background:#eef6ff;border-bottom:1px solid #d6e5fa}
+body .facts-layout strong{color:#0649de;font-size:2rem;font-weight:720}
+body .facts-layout span{color:#38557b;font-size:.81rem;font-weight:550}
+body .section{padding-block:86px}
+body :is(.sectionHead,.storyHead,.featureCopy,.companyGrid,.cta,.assistantPromo,.logisticsHeader,.dataFlowCopy) h2{font-size:clamp(2rem,3.8vw,3.55rem);font-weight:650;line-height:1.17;letter-spacing:-.035em}
+body .sectionHead{align-items:center;gap:40px;margin-bottom:38px}
+body :is(.sectionHead,.companyGrid,.featureCopy) p{font-size:1rem;color:#415777;line-height:1.75}
+body .sectionHead p{max-width:55ch}
+body .soft{background:#f0f7ff}
+body :is(.sectionHead,.storyHead,.featureCopy,.cta,.companyGrid,.assistantPromo,.logisticsHeader,.dataFlowCopy) .eyebrow{display:none}
+body :is(.solutionGrid,.productGrid){gap:22px}
+body :is(.solutionCard,.productCard){border:1px solid #d6e5fa;border-radius:16px;background:white;padding:0 24px 24px;min-height:0;box-shadow:none}
+body :is(.solutionCard,.productCard):hover{border-color:#0649de;box-shadow:0 12px 32px #0649de18;transform:none}
+body :is(.solutionCard,.productCard) .cardPhoto{margin:0 -24px 24px;height:clamp(175px,19vw,255px);background:#eff6ff;border-color:#d6e5fa}
+body .cardPhoto-workstation img,body .cardPhoto-server-rack img{object-fit:cover;object-position:center}
+body .solutionCard>span{display:none}body .productCard>small{margin-top:0;font-size:.75rem;letter-spacing:.04em;color:#0649de;font-weight:650}
+body :is(.solutionCard,.productCard,.industryCard) h3{margin:0 0 10px;color:#071c43;font-size:1.35rem;font-weight:700;line-height:1.25}
+body :is(.solutionCard,.productCard) p{font-size:.96rem;line-height:1.65;color:#415777;margin:0 0 20px}
+body :is(.solutionCard,.productCard) a{font-size:.9rem;font-weight:700;color:#0649de}
+body :is(.darkSection,.ej-section,.ej-sticky){background:#071e52;color:#fff}
+body .storyHead h2{color:#fff}body .storyTrack p{color:#d2e5fc;font-size:.95rem;line-height:1.65}
+body .storyTrack b{background:#0649de;color:white;border-color:#76dbff;font-weight:700}
+body .storyRail{opacity:1;background:linear-gradient(90deg,#0649de,#00c7f7)}
+body .ej-kicker,body .ej-mobile-head,body .ej-step-label,body #ej-number{color:#9fe6ff;font-weight:650}
+body .ej-caption h2{font-weight:650;letter-spacing:-.03em;color:#fff}
+body .ej-caption p,body .ej-mobile p{color:#d7eaff;font-size:1rem;line-height:1.6}
+body .ej-visual{border-radius:16px;border-color:#3174cc;background:#0a2b71}
+body .ej-image-server-rack{object-fit:cover;padding:0}
+body .ej-progress-fill{background:#00c7f7}
+body .ej-cta{color:#a6eaff;font-weight:700;border-color:#5bbdff}
+body .route-track button{color:#e5f4ff;border-color:#85b4ed;font-weight:650}
+body .route-track button[aria-current=step]{background:#0649de;border-color:#00c7f7;color:#fff}
+body .ej-mobile article{background:#0b3076;border-color:#3174cc;border-radius:16px}
+body .ej-mobile article:nth-child(4)>img{object-fit:cover;padding:0}
+body .featureBand{background:#eaf4ff}
+body .featureGrid{background:#eaf4ff;color:#071c43;border-radius:16px}
+body .featureVisual{border-radius:16px}
+body .featureCopy .textLink,body .textLink{color:#0649de;font-weight:700}
+body .logisticsBand{background:#e9f4ff;color:#071c43}
+body .logisticsBand .textLink{color:#0649de;font-weight:700}
+body .dataFlowCopy h2 em,body .globalHero h1 em,body .industryHero h1 em{color:#0649de;font-style:normal}
+body .globalHero{background:linear-gradient(115deg,#f6fbff,#d6eaff);color:#071c43}
+body .globalHero h1{color:#071c43;font-weight:650}
+body .globalHero p{color:#29496e;font-size:1rem}
+body .globalHero .reference-primary,body .industryHero .reference-primary{background:#0649de;border-color:#0649de;color:white;font-weight:700}
+body .pageHero{background:#082c78}
+body .pageHero-photo{background-image:linear-gradient(90deg,#071e52fb 0%,#093280e8 40%,#0757cc50 78%,#0757cc22),var(--page-photo)}
+body .pageHero h1{color:#fff;font-weight:650;letter-spacing:-.035em}
+body .pageHero p{color:#e0efff;font-size:1.05rem;line-height:1.7}
+body .pageHero .eyebrow{display:none}
+body .cta{background:#0649de;color:#fff;padding-block:70px}body .cta h2{color:#fff}
+body .btn.light{color:#0649de;background:white;font-weight:700;border-radius:8px}
+body .factPanel{background:#edf5ff;border-color:#d6e5fa;color:#071c43}
+body .contactPanel{background:#082c78;color:white}
+body .contactPanel p{color:#dbeaff}
+body .contactForm :is(input,textarea,select){border-color:#bfd6f5;color:#071c43;background:#f8fbff}
+body .contactForm label{font-size:.9rem;color:#203e65;font-weight:650}
+body .serviceList article h3{font-weight:650;color:#071c43}
+body .serviceList article p{color:#415777;font-size:.98rem}
+body :is(.industryCard,.brandTile){border-color:#d6e5fa;background:#fff}
+body .industryCard b{color:#0649de}
+body .assistantPromo{background:#082c78;color:white}
+body .assistantPromo h2,body .assistantPromo p{color:white}
+body footer{background:#eef6ff;color:#38557b}body .footerGrid h4{font-size:.88rem;color:#071c43;font-weight:700}body .footerGrid a{font-size:.82rem;color:#38557b}body .footerGrid a:hover{color:#0649de}body .footerBrand p{font-size:.88rem;color:#415777}body .footerBottom{color:#415777;border-color:#d6e5fa}
+body :is(a,button):focus-visible{outline:3px solid #00a7e7;outline-offset:3px}
+@media(min-width:1000px){body .solutionGrid,body .productGrid{grid-template-columns:repeat(6,minmax(0,1fr))}body .solutionGrid>article,body .productGrid>article{grid-column:span 2}body .solutionGrid>article:nth-child(-n+2),body .productGrid>article:nth-child(-n+2){grid-column:span 3}body .solutionGrid>article:nth-child(3),body .productGrid>article:nth-child(3),body .solutionGrid>article:nth-child(4),body .productGrid>article:nth-child(4){grid-column:span 3}body .solutionGrid>article:nth-child(-n+2) .cardPhoto,body .productGrid>article:nth-child(-n+2) .cardPhoto{height:300px}body .solutionGrid>article:nth-child(n+5),body .productGrid>article:nth-child(n+5){grid-column:span 3}}
+@media(max-width:899px){body .hero-reference .reference-photo:after{background:linear-gradient(180deg,#071e52 28%,#0a3186e8 44%,#0657ce38 67%,#061c4970 100%)}body .section{padding-block:56px}body .hero-reference h1{font-size:clamp(2.1rem,8vw,3.25rem)}body .sectionHead{gap:16px;margin-bottom:28px}body .hero-reference p{font-size:1rem}}
+@media(max-width:680px){body .siteHeader .nav{gap:12px}body .section{padding-block:44px}body .solutionGrid,body .productGrid{grid-template-columns:1fr}body .sectionHead p{font-size:1rem}body .solutionCard .cardPhoto,body .productCard .cardPhoto{height:220px}body .hero-reference-actions a{font-size:.84rem}}

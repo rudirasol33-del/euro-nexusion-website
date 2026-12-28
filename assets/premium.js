@@ -3,7 +3,7 @@
   'use strict';
   const image = (name, alt, className = '', eager = false) => {
     const img = document.createElement('img');
-    img.src = `assets/images/${name}.webp`;
+    img.src = ['workstation','server-rack','data-center'].includes(name) ? `assets/images/${name==='workstation'?'enx-workstation-blue':'enx-datacenter-blue'}.png` : `assets/images/${name}.webp`;
     img.alt = alt;
     img.className = className;
     img.loading = eager ? 'eager' : 'lazy';
@@ -37,7 +37,7 @@
   if (heroPhotos[currentPage] && hero) {
     hero.classList.add('pageHero-photo');
     // Inline CSS URLs resolve relative to the document, not this script.
-    hero.style.setProperty('--page-photo', `url("assets/images/${heroPhotos[currentPage]}.webp")`);
+    hero.style.setProperty('--page-photo', `url("assets/images/${['workstation','data-center'].includes(heroPhotos[currentPage])?(heroPhotos[currentPage]==='workstation'?'enx-workstation-blue.png':'enx-datacenter-blue.png'):heroPhotos[currentPage]+'.webp'}")`);
   }
   const map = document.querySelector('.tradeMap');
   if (map) {
@@ -58,6 +58,6 @@
     photo.appendChild(caption);
     company.appendChild(photo);
   }
-  document.documentElement.dataset.design = 'premium-20261021';
+  document.documentElement.dataset.design = 'enx-electric-blue-20261228';
   translate();
 })();

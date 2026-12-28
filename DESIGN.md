@@ -1,0 +1,5 @@
+# Euro Nexusion — Electric Blue
+Purpose: enterprise IT sourcing and B2B technology for Germany, Europe and worldwide. Marketing (Persuade) with one continuous logistics experience.
+Visual world: electric cobalt and cyan drawn from the existing ENX logo, clean white and ice blue, dark royal navy for the journey, authentic-looking illustrative enterprise photography. Manrope 400–700, legible at all screen sizes. Generous but compact sections, strong hierarchy. Accessible focus; motion respects reduced-motion.
+Tokens: #0649DE cobalt; #00C7F7 cyan; #071E52 navy; #071C43 text; #415777 secondary; #F0F7FF cool surface; #D6E5FA border. 16px photo tile radius.
+Preserve established bilingual text, contacts, legal pages, manufacturer references, navigation and existing film/scroll behavior; no new partnership claims. Newly generated photographs are illustrative, not claims about owned infrastructure or specific products.
