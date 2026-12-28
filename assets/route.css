@@ -1,0 +1,34 @@
+/* Euro Nexusion | North Sea route. Design review: Unslop by Damir Sokolovsky (@heydamir), CC BY 4.0. */
+body .hero-reference .reference-photo{background:#071929 url('film/harbour.webp') 66% center/cover no-repeat;overflow:hidden}
+.reference-photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:66% center}
+.hero-reference .reference-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,18,31,.94),rgba(4,18,31,.78) 34%,rgba(4,18,31,.08) 72%),linear-gradient(0deg,#05162788,transparent 28%)}
+body .hero-reference .reference-racks,body .hero-reference-proof,body .hero-reference .hero-kicker{display:none}
+body .hero-reference,body .hero-reference .hero-reference-wrap{min-height:clamp(580px,calc(92svh - 88px),864px)}
+body .hero-reference .hero-reference-wrap{padding-block:80px 112px}
+body .hero-reference h1{font-size:clamp(44px,5vw,84px);font-weight:500;line-height:1.08;letter-spacing:-.045em;max-width:12em;margin:0 0 24px;text-wrap:balance;color:white}
+body .hero-reference-copy{max-width:54%}
+body .hero-reference p{font-size:clamp(16px,1.3vw,20px);line-height:1.6;color:#edf4fa;max-width:464px}
+body .hero-reference-actions{margin-top:32px;gap:12px}
+body .hero-reference-actions a,body .btn{border-radius:8px;font-weight:500;letter-spacing:0}
+body .hero-reference-actions a{min-height:48px;padding:12px 20px;font-size:15px}
+body .hero-reference-actions .reference-primary{background:white;color:#0c2940;border:1px solid white}
+body .hero-reference-actions .reference-secondary{color:white;background:#091c3070;border:1px solid #ffffff85}
+body .hero-reference-actions a:hover{background:#d8f0ff;color:#09213c}
+.route-controls{position:absolute;bottom:32px;left:0;display:flex;align-items:center;gap:16px;z-index:4}
+.route-controls button,.route-controls a{font:500 14px/1.4 inherit;font-family:inherit;font-size:14px;color:#fff;cursor:pointer;background:#081c30a8;border:1px solid #ffffff54;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;gap:8px;text-decoration:none}
+.route-controls svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.5}
+body :is(a,button):focus-visible{outline:3px solid #2e9fdb;outline-offset:4px}
+body .eyebrow,body .ej-kicker,body .ej-mobile-head,body .industryBody small,body .logisticsHeader .eyebrow{letter-spacing:0;text-transform:none;font-size:14px;font-weight:500}
+body .section{padding-block:80px}
+body :is(.solutionCard,.productCard,.industryCard,.brandTile){border-radius:12px;box-shadow:none;transition:border-color .2s ease,background-color .2s ease}
+body :is(.solutionCard,.productCard,.industryCard,.brandTile):hover{transform:none;box-shadow:none;border-color:#7598b2}
+body :is(.solutionCard,.productCard,.industryCard,.brandTile):hover img{transform:none}
+body .ej-dots.route-track{display:flex;gap:4px;align-items:center;height:48px;width:min(100%,320px);margin-top:24px}
+.route-track button{flex:1;background:none;color:inherit;min-height:44px;border:0;border-bottom:2px solid #8e9ba8;font:inherit;font-size:15px;cursor:pointer;font-variant-numeric:tabular-nums}
+.route-track button[aria-current=step]{border-color:#168ace;font-weight:600;background:#168ace20}
+body:has(.consentBanner) .motionToggle{visibility:hidden}
+body .consentBanner{position:relative!important;inset:auto!important;margin:0 auto!important;width:100%!important;max-width:none!important;border-radius:0!important;padding:16px max(24px,calc((100vw - 1280px)/2))!important;box-shadow:none!important;border-bottom:1px solid #d5dfe6}
+body .consentBanner h2{font-size:16px;margin:0 0 4px}
+body .consentBanner p{font-size:14px;line-height:1.5;margin:0 0 8px}
+body .consentBanner button{min-height:40px;font-size:14px}
+@media(max-width:899px){body .hero-reference-copy{max-width:100%}body .hero-reference .hero-reference-wrap{align-items:flex-start;padding:48px 0 240px;min-height:640px}body .hero-reference h1{font-size:clamp(32px,8.6vw,52px);max-width:15em}body .hero-reference p{max-width:440px;font-size:16px}body .hero-reference .reference-photo{background-position:76% bottom;background-size:auto 62%}.reference-photo video{top:auto;height:62%;object-position:76% center}.hero-reference .reference-photo:after{background:linear-gradient(180deg,#071929 38%,#071929db 49%,transparent 75%,#041424a8)}body .section{padding-block:48px}body .hero-reference-actions{margin-top:24px;gap:8px}body .hero-reference-actions a{font-size:14px;padding:12px;min-height:44px}.route-controls{bottom:24px;gap:8px}.route-controls button,.route-controls a{font-size:13px;padding:8px 12px}}
