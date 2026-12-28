@@ -37,7 +37,7 @@
   if (heroPhotos[currentPage] && hero) {
     hero.classList.add('pageHero-photo');
     // Inline CSS URLs resolve relative to the document, not this script.
-    hero.style.setProperty('--page-photo', `url("assets/images/${['workstation','data-center'].includes(heroPhotos[currentPage])?(heroPhotos[currentPage]==='workstation'?'enx-workstation-blue.png':'enx-datacenter-blue.png'):heroPhotos[currentPage]+'.webp'}")`);
+    hero.style.setProperty('--page-photo', `url("${new URL("assets/images/",document.baseURI).href}${['workstation','data-center'].includes(heroPhotos[currentPage])?(heroPhotos[currentPage]==='workstation'?'enx-workstation-blue.png':'enx-datacenter-blue.png'):heroPhotos[currentPage]+'.webp'}")`);
   }
   const map = document.querySelector('.tradeMap');
   if (map) {
