@@ -80,16 +80,16 @@ foreach (['Name' => $name, 'Unternehmen' => $companyLabel, 'E-Mail' => $email, '
           . $escape($label) . '</td><td style="padding:14px 12px;border-bottom:1px solid #e4ecf7;color:#142d50;font-size:15px;word-break:break-word;vertical-align:top;">'
           . $escape($value) . '</td></tr>';
 }
-$logoFile = __DIR__ . '/assets/images/view-enterprise-mail-logo.png';
+$logoFile = __DIR__ . '/assets/images/euro-nexusion-mail-logo.png';
 $logo = is_readable($logoFile) ? file_get_contents($logoFile) : false;
 $logoMarkup = $logo !== false
-    ? '<img src="cid:view-enterprise-logo@euro-nexusion.de" width="220" alt="View Enterprise" style="display:block;width:220px;max-width:100%;height:auto;margin:0 auto;border:0;">'
-    : '<span style="font-size:23px;font-weight:bold;color:#10294c;">View Enterprise</span>';
+    ? '<img src="cid:euro-nexusion-logo@euro-nexusion.de" width="240" alt="Euro Nexusion" style="display:block;width:240px;max-width:100%;height:auto;margin:0 auto;border:0;">'
+    : '<span style="font-size:23px;font-weight:bold;color:#10294c;">Euro Nexusion</span>';
 $html = '<!doctype html><html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Neue Website-Anfrage</title></head>'
       . '<body style="margin:0;padding:0;background:#edf3fa;font-family:Arial,Helvetica,sans-serif;color:#142d50;">'
       . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#edf3fa;"><tr><td align="center" style="padding:24px 12px;">'
       . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:620px;background:#ffffff;border:1px solid #dce8f6;border-radius:14px;overflow:hidden;">'
-      . '<tr><td align="center" style="padding:0 24px;background:#ffffff;">' . $logoMarkup . '</td></tr>'
+      . '<tr><td align="center" style="padding:20px 24px;background:#ffffff;">' . $logoMarkup . '</td></tr>'
       . '<tr><td style="background:#1059c7;padding:28px 30px;color:#ffffff;border-top:5px solid #28b9e8;">'
       . '<div style="font-size:11px;font-weight:bold;letter-spacing:2px;color:#d9efff;">EURO NEXUSION &nbsp; / &nbsp; KONTAKT</div>'
       . '<h1 style="font-size:27px;line-height:1.2;margin:13px 0 9px;color:#ffffff;">Neue Website-Anfrage</h1>'
@@ -120,10 +120,10 @@ $body .= 'Content-Type: text/html; charset=UTF-8' . $crlf
       . 'Content-Transfer-Encoding: base64' . $crlf . $crlf . $encode($html);
 if ($logo !== false) {
     $body .= '--' . $related . $crlf
-          . 'Content-Type: image/png; name="view-enterprise-logo.png"' . $crlf
+          . 'Content-Type: image/png; name="euro-nexusion-logo.png"' . $crlf
           . 'Content-Transfer-Encoding: base64' . $crlf
-          . 'Content-ID: <view-enterprise-logo@euro-nexusion.de>' . $crlf
-          . 'Content-Disposition: inline; filename="view-enterprise-logo.png"' . $crlf . $crlf
+          . 'Content-ID: <euro-nexusion-logo@euro-nexusion.de>' . $crlf
+          . 'Content-Disposition: inline; filename="euro-nexusion-logo.png"' . $crlf . $crlf
           . $encode($logo) . '--' . $related . '--' . $crlf;
 }
 $body .= '--' . $boundary . '--' . $crlf;
